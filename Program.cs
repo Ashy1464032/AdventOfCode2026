@@ -6,3 +6,8 @@ Console.WriteLine("---- Advent Of Code ----");
 Console.WriteLine("Day 1:");
 Day1.Run();
 #endregion
+
+#region Day 2
+Console.WriteLine("Day 2:");
+Day2.Run();
+#endregion
